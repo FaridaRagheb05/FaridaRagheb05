@@ -20,11 +20,13 @@ A zero-trust authorization protocol for LLM multi-agent systems. Sidecar proxies
 
 ### <img src="assets/layer-2.svg" height="18" alt=""> Distributed systems and data
 
+<a href="https://github.com/FaridaRagheb05/resale-properties-database"><img src="assets/resale-app.png" width="300" align="right" alt="The resale properties web app listing all 8,574 properties"></a>
+
 **[RescueMesh](https://github.com/GM-Sniper/RescueMesh)** · team project · *Rust · gRPC*<br>
 A fault-tolerant campus emergency-response system on three equal peer nodes with no leader. We wrote our own heartbeats, failure detection, replication and recovery, and measured 1.17 ms median discovery.
 
-**[Resale Properties Database](https://github.com/FaridaRagheb05/resale-properties-database)** · *Python · MySQL · Streamlit · Aiven*<br>
-8,574 property listings that I crawled and loaded into MySQL, with a [live web app](https://resale-properties.streamlit.app/) for searching and analysing the resale market.
+**[Resale Properties Database](https://github.com/FaridaRagheb05/resale-properties-database)** · *Python · MySQL · Streamlit*<br>
+8,574 property listings that I crawled and loaded into MySQL, with a Streamlit web app for searching and analysing the resale market, pictured on the right.
 
 ### <img src="assets/layer-3.svg" height="18" alt=""> Operating systems
 
