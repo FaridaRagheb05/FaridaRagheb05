@@ -15,46 +15,46 @@ Right now I'm an AI/Software Engineering Working Student at Deloitte, building a
 
 ### <img src="assets/layer-1.svg" height="18" alt=""> AI and security
 
-**LEX** · senior thesis with Cyshield, private repo · <sub>Python · LangGraph · JWT/mTLS</sub><br>
+**LEX** · senior thesis with Cyshield, private repo · *Python · LangGraph · JWT/mTLS*<br>
 A zero-trust authorization protocol for LLM multi-agent systems. Sidecar proxies enforce least-privilege policies between agents over JWT/mTLS, and it blocked all 47 confused-deputy and privilege-escalation attacks we tested.
 
 ### <img src="assets/layer-2.svg" height="18" alt=""> Distributed systems and data
 
-**[RescueMesh](https://github.com/GM-Sniper/RescueMesh)** · team project · <sub>Rust · gRPC</sub><br>
+**[RescueMesh](https://github.com/GM-Sniper/RescueMesh)** · team project · *Rust · gRPC*<br>
 A fault-tolerant campus emergency-response system on three equal peer nodes with no leader. We wrote our own heartbeats, failure detection, replication and recovery, and measured 1.17 ms median discovery.
 
-**[Resale Properties Database](https://github.com/FaridaRagheb05/resale-properties-database)** · <sub>Python · MySQL · Streamlit · Aiven</sub><br>
+**[Resale Properties Database](https://github.com/FaridaRagheb05/resale-properties-database)** · *Python · MySQL · Streamlit · Aiven*<br>
 8,574 property listings that I crawled and loaded into MySQL, with a [live web app](https://resale-properties.streamlit.app/) for searching and analysing the resale market.
 
 ### <img src="assets/layer-3.svg" height="18" alt=""> Operating systems
 
-**[Process Manager in Rust](https://github.com/FaridaRagheb05/Linux_Process_Manager_Rust)** · <sub>Rust</sub><br>
+**[Process Manager in Rust](https://github.com/FaridaRagheb05/Linux_Process_Manager_Rust)** · *Rust*<br>
 Process control blocks, five CPU scheduling algorithms, mutexes, semaphores and read-write locks, and memory allocation with fragmentation tracking.
 
 ### <img src="assets/layer-4.svg" height="18" alt=""> Hardware and embedded
 
 <img src="assets/placement.png" width="250" align="right" alt="Placement heatmap from my simulated annealing placer: 52 by 52 grid, HPWL 2,168">
 
-**[Structured ASIC Placer](https://github.com/FaridaRagheb05/Structured-ASIC-Simulated-Annealing-Placement-Tool)** · <sub>Python</sub><br>
+**[Structured ASIC Placer](https://github.com/FaridaRagheb05/Structured-ASIC-Simulated-Annealing-Placement-Tool)** · *Python*<br>
 Simulated annealing placement with incremental HPWL updates, benchmarked on designs of up to 1,200 cells and 1,100 nets. The heatmap is one of its placements.
 
-**[Standard Cell Library](https://github.com/FaridaRagheb05/Standard-Cell-Library-Design-and-Characterization)** · <sub>SPICE · ngspice · Python</sub><br>
+**[Standard Cell Library](https://github.com/FaridaRagheb05/Standard-Cell-Library-Design-and-Characterization)** · *SPICE · ngspice · Python*<br>
 13 SKY130 cells with automated NLDM characterization in ngspice and a generated Liberty timing library.
 
-**[Autonomous Parking](https://github.com/FaridaRagheb05/Autonomous-Parking)** · <sub>C · STM32 · FreeRTOS</sub><br>
+**[Autonomous Parking](https://github.com/FaridaRagheb05/Autonomous-Parking)** · *C · STM32 · FreeRTOS*<br>
 A car that scans for a gap with ultrasonic sensors, checks that it fits and parks itself.
 
 <br clear="right">
 
 ## Experience
 
-**Deloitte** · AI/Software Engineering Working Student · <sub>Jul 2026 – present</sub><br>
+**Deloitte** · AI/Software Engineering Working Student · *Jul 2026 – present*<br>
 Shipped an AI SOC assistant with a RAG pipeline over security playbooks and MITRE ATT&CK, and integrated FastAPI AI services with React and Spring Boot, deployed on GCP through CI/CD.
 
-**The American University in Cairo** · Undergraduate Teaching Assistant · <sub>Jan 2025 – Jun 2026</sub><br>
+**The American University in Cairo** · Undergraduate Teaching Assistant · *Jan 2025 – Jun 2026*<br>
 Computer Organization and Assembly: guided 70 students a semester through x86 and RISC-V, and co-wrote assessments and grading rubrics.
 
-**Mercedes-Benz** · Intern · <sub>Aug 2024</sub><br>
+**Mercedes-Benz** · Intern · *Aug 2024*<br>
 Troubleshot network and system issues in data-room operations and validated Autoline, a global Mercedes-Benz service application.
 
 Outside class: HR Director at CSEA, International Peer Leader at AUC, and top 5 of 50 teams at the P&G Stand Out Case Competition.
