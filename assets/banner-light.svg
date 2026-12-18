@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Farida Ragheb, Computer Engineering at AUC">
 <style>
 .layer { animation: drop 0.6s ease-out both; }
-@keyframes drop { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes drop { from { transform: translateY(-10px); } to { transform: translateY(0); } }
 @media (prefers-reduced-motion: reduce) { .layer { animation: none; } }
 </style>
 <rect x="1" y="1" width="1198" height="298" rx="14" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.5"/>
