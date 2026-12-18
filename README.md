@@ -23,7 +23,7 @@ A zero-trust authorization protocol for LLM multi-agent systems. Sidecar proxies
 **[RescueMesh](https://github.com/GM-Sniper/RescueMesh)** · team project · <sub>Rust · gRPC</sub><br>
 A fault-tolerant campus emergency-response system on three equal peer nodes with no leader. We wrote our own heartbeats, failure detection, replication and recovery, and measured 1.17 ms median discovery.
 
-**[Resale Properties Database](https://github.com/FaridaRagheb05/database_project)** · <sub>Python · MySQL · Streamlit · Aiven</sub><br>
+**[Resale Properties Database](https://github.com/FaridaRagheb05/resale-properties-database)** · <sub>Python · MySQL · Streamlit · Aiven</sub><br>
 8,574 property listings that I crawled and loaded into MySQL, with a [live web app](https://resale-properties.streamlit.app/) for searching and analysing the resale market.
 
 ### <img src="assets/layer-3.svg" height="18" alt=""> Operating systems
